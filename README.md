@@ -79,7 +79,7 @@ Danach aktualisiert sich mmMakeItMarkdown selbst: Die App sucht täglich nach ne
 
 ## Voraussetzungen
 
-- macOS 14 (Sonoma) oder neuer, Mac mit Apple-Chip oder Intel
+- macOS 14 (Sonoma), macOS 15 (Sequoia) oder neuer, Mac mit Apple-Chip oder Intel
 - Für MarkItDown ein Python ab 3.10 (z. B. von [python.org](https://www.python.org/downloads/macos/) oder mit Homebrew: `brew install python`)
 - Alte Office-Formate (`.doc`, `.ppt`) bitte zuerst als `.docx` bzw. `.pptx` speichern; gescannte PDFs enthalten keinen Text.
 
@@ -154,7 +154,7 @@ After that mmMakeItMarkdown updates itself: it checks for new versions daily and
 
 ### Requirements
 
-- macOS 14 (Sonoma) or later, Mac with Apple silicon or Intel
+- macOS 14 (Sonoma), macOS 15 (Sequoia) or later, Mac with Apple silicon or Intel
 - Python 3.10 or later for MarkItDown (e.g. from [python.org](https://www.python.org/downloads/macos/) or with Homebrew: `brew install python`)
 - Please save old Office files (`.doc`, `.ppt`) as `.docx` or `.pptx` first; scanned PDFs contain no text.
 
